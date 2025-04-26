@@ -1,0 +1,22 @@
+{
+  "name": "@katerlouis/tailwind-absolute-awesomeness",
+  "version": "1.0.1",
+  "description": "A tailwind plugin for shorter absolute and fixed positioning, supporting tailwind spacing.",
+  "main": "index.js",
+  "repository": "https://github.com/katerlouis/tailwind-absolute-awesomeness",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "tailwind",
+    "tailwindcss"
+  ],
+  "author": "René Eschke",
+  "license": "ISC",
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "tailwindcss": ">=3.0.0 || insiders"
+  }
+}

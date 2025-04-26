@@ -1,0 +1,108 @@
+/*  */
+/*  */
+@utility atl-* {
+  position: absolute;
+  top: --spacing(--value(number));
+  top: --value([*]);
+  left: --spacing(--value(number));
+  left: --value([*]);
+}
+@utility abl-* {
+  position: absolute;
+  bottom: --spacing(--value(number));
+  bottom: --value([*]);
+  left: --spacing(--value(number));
+  left: --value([*]);
+}
+@utility atr-* {
+  position: absolute;
+  top: --spacing(--value(number));
+  top: --value([*]);
+  right: --spacing(--value(number));
+  right: --value([*]);
+}
+@utility abr-* {
+  position: absolute;
+  bottom: --spacing(--value(number));
+  bottom: --value([*]);
+  right: --spacing(--value(number));
+  right: --value([*]);
+}
+
+/*  */
+/*  */
+@utility atl {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+@utility abl {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+@utility atr {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+@utility abr {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+/*  */
+/*  */
+@utility ftl-* {
+  position: fixed;
+  top: --spacing(--value(number));
+  top: --value([*]);
+  left: --spacing(--value(number));
+  left: --value([*]);
+}
+@utility fbl-* {
+  position: fixed;
+  bottom: --spacing(--value(number));
+  bottom: --value([*]);
+  left: --spacing(--value(number));
+  left: --value([*]);
+}
+@utility ftr-* {
+  position: fixed;
+  top: --spacing(--value(number));
+  top: --value([*]);
+  right: --spacing(--value(number));
+  right: --value([*]);
+}
+@utility fbr-* {
+  position: fixed;
+  bottom: --spacing(--value(number));
+  bottom: --value([*]);
+  right: --spacing(--value(number));
+  right: --value([*]);
+}
+
+/*  */
+/*  */
+@utility ftl {
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+@utility fbl {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+@utility ftr {
+  position: fixed;
+  top: 0;
+  right: 0;
+}
+@utility fbr {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+}
+

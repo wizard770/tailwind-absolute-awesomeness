@@ -1,0 +1,130 @@
+@utility absolute-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+}
+/*  */
+/*  */
+@utility absolute-center-top {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  translate: -50% 0;
+}
+@utility absolute-center-right {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  translate: 0 -50%;
+}
+@utility absolute-center-bottom {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  translate: -50% 0;
+}
+@utility absolute-center-left {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  translate: 0 -50%;
+}
+/*  */
+/*  */
+@utility absolute-center-top-* {
+  position: absolute;
+  left: 50%;
+  top: --spacing(--value(number));
+  top: --value([*]);
+  translate: -50% 0;
+}
+@utility absolute-center-right-* {
+  position: absolute;
+  right: --spacing(--value(number));
+  right: --value([*]);
+  top: 50%;
+  translate: 0 -50%;
+}
+@utility absolute-center-bottom-* {
+  position: absolute;
+  left: 50%;
+  bottom: --spacing(--value(number));
+  bottom: --value([*]);
+  translate: -50% 0;
+}
+@utility absolute-center-left-* {
+  position: absolute;
+  left: --spacing(--value(number));
+  left: --value([*]);
+  top: 50%;
+  translate: 0 -50%;
+}
+
+
+/*  */
+/*  */
+/*  */
+/*  */
+@utility fixed-center {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+}
+/*  */
+/*  */
+@utility fixed-center-top {
+  position: fixed;
+  left: 50%;
+  top: 0;
+  translate: -50% 0;
+}
+@utility fixed-center-right {
+  position: fixed;
+  right: 0;
+  top: 50%;
+  translate: 0 -50%;
+}
+@utility fixed-center-bottom {
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  translate: -50% 0;
+}
+@utility fixed-center-left {
+  position: fixed;
+  left: 0;
+  top: 50%;
+  translate: 0 -50%;
+}
+/*  */
+/*  */
+@utility fixed-center-top-* {
+  position: fixed;
+  left: 50%;
+  top: --spacing(--value(number));
+  top: --value([*]);
+  translate: -50% 0;
+}
+@utility fixed-center-right-* {
+  position: fixed;
+  right: --spacing(--value(number));
+  right: --value([*]);
+  top: 50%;
+  translate: 0 -50%;
+}
+@utility fixed-center-bottom-* {
+  position: fixed;
+  left: 50%;
+  bottom: --spacing(--value(number));
+  bottom: --value([*]);
+  translate: -50% 0;
+}
+@utility fixed-center-left-* {
+  position: fixed;
+  left: --spacing(--value(number));
+  left: --value([*]);
+  top: 50%;
+  translate: 0 -50%;
+}
